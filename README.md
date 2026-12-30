@@ -23,6 +23,10 @@ STL is intended for 3D printing. GLB carries the current posed geometry, UV coor
 
 ![HeroForge Exporter Widget](./ss.png)
 
+## STL surface detail
+
+Fine details (engravings, leaves, fabric) only exist in HeroForge's normal maps, not in its meshes. Set **Surface detail** to High to round the meshes and sculpt those details into the STL. The export can take half a minute, during which the page does not respond, and the file is much larger.
+
 ## GLB export
 
 The GLB file contains the posed model with:
